@@ -1,0 +1,28 @@
+.header {
+  background-color: black;
+  color: white;
+  padding: 0 40px; /* remove top padding completely */
+  font-family: 'Segoe UI', sans-serif;
+  text-align: left;
+  position: absolute;
+  top: 0;          /* stick to the top edge */
+  left: 0;
+  width: 100%;
+}
+
+.header h1 {
+  margin: 10px 0 0 0;   /* small space from the very top */
+  font-size: 36px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+/* red underline */
+.header h1::after {
+  content: "";
+  display: block;
+  width: 180px;
+  height: 3px;
+  background-color: red;
+  margin-top: 6px;
+}

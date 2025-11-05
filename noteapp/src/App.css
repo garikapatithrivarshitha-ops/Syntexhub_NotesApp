@@ -1,0 +1,168 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #000, #111);
+  color: white;
+  min-height: 100vh;
+}
+
+.app-container {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  border-bottom: 4px solid orange;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.note-input {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  padding: 20px;
+  width: 380px;
+  margin: 0 auto;
+  box-shadow: 0 0 15px rgba(255, 165, 0, 0.2);
+}
+
+.note-input input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: #222;
+  color: white;
+  margin-bottom: 10px;
+  outline: none;
+}
+
+.note-input textarea {
+  width: 100%;
+  height: 100px;
+  border-radius: 10px;
+  border: none;
+  padding: 10px;
+  background: #222;
+  color: white;
+  resize: none;
+  outline: none;
+}
+
+.note-buttons {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.add-btn,
+.save-btn {
+  border: none;
+  color: black;
+  padding: 8px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.add-btn {
+  background: orange;
+}
+
+.add-btn:hover {
+  background: darkorange;
+}
+
+.save-btn {
+  background: limegreen;
+}
+
+.save-btn:hover {
+  background: green;
+  color: white;
+}
+
+.save-btn:disabled {
+  background: gray;
+  cursor: not-allowed;
+  color: #222;
+}
+
+.char-left {
+  font-size: 0.8rem;
+  color: gray;
+}
+
+.notes-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.note-card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  width: 240px;
+  padding: 15px;
+  text-align: left;
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(255, 165, 0, 0.2);
+}
+
+.note-card:hover {
+  transform: scale(1.03);
+}
+
+.note-card h3 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  color: orange;
+}
+
+.note-card p {
+  color: #fff;
+  min-height: 40px;
+  margin-bottom: 12px;
+}
+
+.btns {
+  display: flex;
+  justify-content: space-between;
+}
+
+.edit-btn,
+.delete-btn {
+  background: transparent;
+  border: 1px solid orange;
+  color: orange;
+  padding: 4px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edit-btn:hover {
+  background: orange;
+  color: black;
+}
+
+.delete-btn {
+  border-color: red;
+  color: red;
+}
+
+.delete-btn:hover {
+  background: red;
+  color: white;
+}
+
+.empty {
+  color: gray;
+  margin-top: 20px;
+}
